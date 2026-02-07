@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Rose Day Prapti 🌹</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+      background-size: cover;
+      background-position: center;
+      min-height: 100vh;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .page { display: none; text-align: center; padding: 30px; max-width: 700px; }
+    .active { display: block; }
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+      color: #ffb6c1;
+      text-shadow: 0 0 15px rgba(255,182,193,0.8);
+    }
+    .rose-outline {
+      font-size: 6rem;
+      margin: 20px 0;
+      filter: drop-shadow(0 0 10px pink);
+    }
+    p {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+    button {
+      padding: 12px 35px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(45deg, #ff4d6d, #ff85a1);
+      color: #fff;
+      cursor: pointer;
+      box-shadow: 0 0 15px rgba(255,77,109,0.7);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255,77,109,1);
+    }
+  </style>
+</head>
+<body>  <!-- Page 1 -->  <div class="page active" id="page1">
+    <div class="rose-outline">🌹</div>
+    <h1>Happy Gulaab Din</h1>
+    <button onclick="goToPage(2)">Okk ji</button>
+  </div>  <!-- Page 2 -->  <div class="page" id="page2">
+    <h1>Prapti 🌹</h1>
+    <p>
+      Jaise ek rose apni khushboo se poora mahaul khoobsurat bana deta hai,
+      waise hi Prapti apni simplicity, softness aur warmth se har pal ko special bana deti hai.
+      Roses khoobsurat hote hain, par unki khoobsurti sirf dekhne tak hoti hai—
+      aur Prapti ki khoobsurti mehsoos hoti hai.
+      <br><br>
+      Millions of roses exist in this world,
+      but you are the most prettiest one 🌹
+    </p>
+    <button onclick="goToPage(3)">Okk ji</button>
+  </div>  <!-- Page 3 -->  <div class="page" id="page3">
+    <h1>Happy Rose Day Babe 🌹</h1>
+    <p>
+      Poppa Bears loves you!! ❤️
+    </p>
+  </div>  <script>
+    function goToPage(pageNumber) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById('page' + pageNumber).classList.add('active');
+    }
+  </script></body>
+</html>
